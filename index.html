@@ -3,18 +3,257 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sylvia Wang's electrical engineering portfolio.">
     <title>Sylvia Wang | Electrical Engineering Portfolio</title>
-</head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-    <h1>Sylvia Wang</h1>
-    <h2>Electrical Engineering Student</h2>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            SYLVIA WANG <span>/ 2026</span>
+        </a>
 
-    <p>
-        Welcome to my electrical engineering portfolio.
-    </p>
+        <nav aria-label="Main navigation">
+            <a href="#projects">PROJECTS</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
 
-    <h2>Projects</h2>
-    <p>Project information coming soon.</p>
+    <main>
+        <section class="hero reveal">
+            <p class="eyebrow">
+                ELECTRICAL ENGINEERING / HARDWARE / DESIGN
+            </p>
+
+            <h1>
+                <span>BUILD.</span>
+                <span class="outline">TEST.</span>
+                <span>ITERATE.</span>
+            </h1>
+
+            <div class="hero-bottom">
+                <p>
+                    Electrical engineering student documenting the process behind
+                    PCBs, data acquisition systems, embedded hardware, and physical
+                    prototypes.
+                </p>
+
+                <p class="mono">
+                    CAL POLY POMONA<br>
+                    2022 → PRESENT
+                </p>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                ELECTRICAL <b>+</b>
+                PCB DESIGN <b>+</b>
+                DATA ACQUISITION <b>+</b>
+                EMBEDDED SYSTEMS <b>+</b>
+                MECHANICAL DESIGN <b>+</b>
+                ELECTRICAL <b>+</b>
+                PCB DESIGN <b>+</b>
+            </div>
+        </div>
+
+        <section id="projects" class="projects-section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">SELECTED WORK</p>
+
+                <h2>
+                    PROJECTS<span class="accent">.</span>
+                </h2>
+
+                <p class="section-intro">
+                    A growing archive of school, team, and personal projects.
+                    Electrical engineering is the primary focus, with mechanical
+                    design included where it supports the complete system.
+                </p>
+            </div>
+
+            <div class="filter-row reveal" aria-label="Project categories">
+                <button class="filter active" data-filter="all">
+                    ALL
+                </button>
+
+                <button class="filter" data-filter="electrical">
+                    ELECTRICAL
+                </button>
+
+                <button class="filter" data-filter="mechanical">
+                    MECHANICAL
+                </button>
+            </div>
+
+            <div class="project-list">
+                <a class="project-card reveal" data-category="electrical" href="#">
+                    <div class="project-number">001</div>
+
+                    <div class="project-info">
+                        <p class="project-type">
+                            ELECTRICAL / PCB DESIGN
+                        </p>
+
+                        <h3>Data Acquisition Board</h3>
+
+                        <p>
+                            Custom PCB for conditioning, measuring, and logging
+                            sensor data.
+                        </p>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>KI-CAD</span>
+                        <span>2025–2026</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-card reveal" data-category="electrical" href="#">
+                    <div class="project-number">002</div>
+
+                    <div class="project-info">
+                        <p class="project-type">
+                            ELECTRICAL / CONTROL
+                        </p>
+
+                        <h3>Thermal Control PCB</h3>
+
+                        <p>
+                            Temperature-monitoring and control hardware developed
+                            for a team system.
+                        </p>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>PCB DESIGN</span>
+                        <span>2025–2026</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-card reveal" data-category="electrical" href="#">
+                    <div class="project-number">003</div>
+
+                    <div class="project-info">
+                        <p class="project-type">
+                            ELECTRICAL / INTERFACE
+                        </p>
+
+                        <h3>Dashboard LCD PCB</h3>
+
+                        <p>
+                            Interface board designed to connect a vehicle dashboard
+                            display to its electronics.
+                        </p>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>HARDWARE</span>
+                        <span>2025–2026</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-card reveal" data-category="mechanical" href="#">
+                    <div class="project-number">004</div>
+
+                    <div class="project-info">
+                        <p class="project-type">
+                            MECHANICAL / CAD
+                        </p>
+
+                        <h3>Frame and Suspension Design</h3>
+
+                        <p>
+                            Vehicle frame and suspension concept developed through
+                            CAD and design analysis.
+                        </p>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>SOLIDWORKS</span>
+                        <span>2024–2025</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-card reveal" data-category="mechanical" href="#">
+                    <div class="project-number">005</div>
+
+                    <div class="project-info">
+                        <p class="project-type">
+                            MECHANICAL / PRODUCT DESIGN
+                        </p>
+
+                        <h3>Handheld Medical Device</h3>
+
+                        <p>
+                            Handheld device concept balancing ergonomics,
+                            enclosure design, and usability.
+                        </p>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>CAD</span>
+                        <span>2024–2025</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+            <p class="eyebrow">THE APPROACH</p>
+
+            <h2>
+                CURIOUS ABOUT THE<br>
+                <span class="outline">WHOLE SYSTEM.</span>
+            </h2>
+
+            <p>
+                I am an electrical engineering student interested in hardware
+                design, PCB development, automotive systems, and the connection
+                between physical devices and the software that controls them.
+            </p>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <p class="eyebrow">WANT TO TALK?</p>
+
+            <h2>
+                LET'S MAKE<br>
+                <span class="outline">SOMETHING.</span>
+            </h2>
+
+            <div class="contact-links">
+                <a href="mailto:your-email@example.com">
+                    EMAIL ↗
+                </a>
+
+                <a href="https://github.com/swang6461" target="_blank" rel="noopener">
+                    GITHUB ↗
+                </a>
+
+                <a href="#">
+                    LINKEDIN ↗
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        SYLVIA WANG / ELECTRICAL ENGINEERING / 2026
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
